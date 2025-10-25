@@ -1,0 +1,98 @@
+/* styles.css - TecnoBio */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #0a0f14;
+  color: #e9f1f7;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* NOVO ESTILO: Header para centralizar o logo */
+.main-header {
+  padding: 40px 20px;
+  background: radial-gradient(circle at top, #12202d, #0a0f14);
+  display: flex;
+  justify-content: center; /* Centraliza o logo horizontalmente */
+  align-items: center;
+  min-height: 200px; /* Garante um bom espaçamento no topo */
+}
+
+/* NOVO ESTILO: Logo grande e responsivo */
+.logo-grande {
+  width: 300px; /* Tamanho no desktop (pode ajustar) */
+  max-width: 90%; /* Garante que caiba na tela do celular */
+  height: auto;
+  display: block;
+}
+
+/* Removido: estilos antigos de .logo, h1 e header p */
+
+section {
+  padding: 50px 20px;
+}
+
+h2 {
+  font-size: 2em;
+  color: #4dd7a5;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap; /* Permite quebrar linha em telas menores (responsivo) */
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #111a23;
+  border: 1px solid #1f2e3d;
+  border-radius: 12px;
+  padding: 25px;
+  width: 280px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(77, 215, 165, 0.3);
+}
+
+.card h3 {
+  color: #68f0c6;
+  margin-bottom: 10px;
+  font-size: 1.3em;
+}
+
+/* =========================================================
+  === ESTILOS PARA OS CARDS CLICÁVEIS (.card-link) ===
+  (Garante a aparência e o funcionamento do link)
+  =========================================================
+*/
+
+/* 1. Estiliza o link <a> para envolver o card e remover estilos padrão de link */
+.card-link {
+  text-decoration: none; /* Remove o sublinhado */
+  color: inherit; /* Herda a cor do texto do body */
+  display: block; /* Ocupa todo o espaço do card no layout */
+}
+
+/* 2. Garante que o título e parágrafo mantenham suas cores originais */
+.card-link .card h3 {
+  color: #68f0c6;
+}
+
+.card-link .card p {
+    color: #e9f1f7; 
+}
+
+/* 3. Aplica o cursor de "mão" ao passar o mouse sobre os cards linkados */
+.card-link:hover {
+  cursor: pointer;
+}
